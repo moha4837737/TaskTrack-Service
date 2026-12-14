@@ -52,3 +52,13 @@ See the [docs/screenshots](docs/screenshots) folder.
 
 ## Attribution
 Original project written from scratch for this assignment. No third-party code base was used.
+## Production Deployment (VPS / Cloud)
+
+1. Verify Git & Docker: `git --version && docker --version`
+2. Clone repo: `git clone https://github.com/moha4837737/TaskTrack-Service.git && cd TaskTrack-Service`
+3. Build & run: `docker compose up -d --build`
+4. Expose port `5000` publicly.
+
+## Production URL
+
+https://miniature-goggles-wr44wx6p9jxg3gp9v-5000.app.github.dev
