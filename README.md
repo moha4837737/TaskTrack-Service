@@ -52,6 +52,7 @@ See the [docs/screenshots](docs/screenshots) folder.
 
 ## Attribution
 Original project written from scratch for this assignment. No third-party code base was used.
+
 ## Production Deployment (VPS / Cloud)
 
 1. Verify Git & Docker: `git --version && docker --version`
